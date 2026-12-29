@@ -1,0 +1,38 @@
+# CreatorClick
+
+> Create Better. Click Smarter.
+
+CreatorClick is a free, browser-based collection of YouTube creator tools designed to help video creators worldwide inspect thumbnails, compare designs, verify image dimensions, test mobile readability, and refine video titles.
+
+## Key Characteristics
+
+- **Cost:** Free to use with no account or registration required.
+- **Privacy:** All image processing runs locally inside the user's browser using standard HTML5 Canvas, File, and Image APIs. Uploaded thumbnail files are never sent to external servers.
+- **Architecture:** Static React, Vite, and TypeScript single-page application. No backend, no paid APIs, and no database required.
+- **Limitations:** CreatorClick does not predict YouTube click-through rate (CTR), forecast views, measure viewer psychology, or guarantee channel growth. Tools provide objective technical checks (pixel dimensions, aspect ratio, file size, character count, luminance contrast sampling, and realistic display-size previews).
+
+## Core Tools
+
+- [Thumbnail Preview Studio](https://creatorclick.netlify.app/tools/thumbnail-preview-studio): Upload JPG, PNG, or WebP thumbnails and preview them in realistic desktop feed, mobile feed, and small suggested-video layouts with light and dark theme toggles and downloadable PNG preview composites.
+- [Thumbnail Comparison](https://creatorclick.netlify.app/tools/thumbnail-comparison): Upload up to three thumbnails side by side to compare dimensions, aspect ratios, file formats, file sizes, and small-size clarity.
+- [Thumbnail Size Checker](https://creatorclick.netlify.app/tools/thumbnail-size-checker): Detect actual pixel width and height, calculate exact aspect ratio, check file format and YouTube's 2 MB upload limit, and toggle a timestamp safe-zone overlay.
+- [YouTube Title Checker](https://creatorclick.netlify.app/tools/youtube-title-checker): Check title length against YouTube's 100-character limit with remaining count, mobile and desktop truncation previews, and practical readability suggestions.
+- [Title Comparison](https://creatorclick.netlify.app/tools/title-comparison): Compare up to three YouTube title drafts side by side for character count, word count, mobile visibility, and clarity feedback.
+- [Thumbnail Readability Checker](https://creatorclick.netlify.app/tools/thumbnail-readability-checker): Preview thumbnails at reduced feed sizes (320px, 168px, 120px) with grayscale and blur squint-test toggles plus local canvas luminance and contrast analysis.
+
+## Educational Guides
+
+- [Blog Index](https://creatorclick.netlify.app/blog): Practical guides on YouTube thumbnail dimensions, title clarity, objective thumbnail comparison, and mobile readability.
+- [YouTube Thumbnail Dimensions Guide](https://creatorclick.netlify.app/blog/youtube-thumbnail-dimensions-guide): Recommended 1280×720 pixels, 16:9 ratio, 2 MB limit, and supported file formats.
+- [How to Write Clear YouTube Titles](https://creatorclick.netlify.app/blog/how-to-write-clear-youtube-titles): Structuring concise titles that stay readable on mobile feeds.
+- [Comparing YouTube Thumbnails Objectively](https://creatorclick.netlify.app/blog/comparing-youtube-thumbnails-objectively): A checklist for side-by-side thumbnail reviews without guesswork.
+- [Mobile Thumbnail Readability Checklist](https://creatorclick.netlify.app/blog/mobile-thumbnail-readability-checklist): Keeping text, subjects, and contrast legible on small screens.
+
+## Company & Legal Pages
+
+- [All Tools](https://creatorclick.netlify.app/tools)
+- [About CreatorClick](https://creatorclick.netlify.app/about)
+- [Contact](https://creatorclick.netlify.app/contact)
+- [Privacy Policy](https://creatorclick.netlify.app/privacy-policy)
+- [Terms of Use](https://creatorclick.netlify.app/terms-of-use)
+- [Disclaimer](https://creatorclick.netlify.app/disclaimer)

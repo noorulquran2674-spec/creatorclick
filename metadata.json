@@ -1,0 +1,6 @@
+{
+  "name": "CreatorClick",
+  "description": "Free browser-based YouTube thumbnail and title tools to preview, compare, check dimensions, and inspect readability locally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

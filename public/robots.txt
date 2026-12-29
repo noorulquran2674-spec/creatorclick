@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update this URL to match your deployed Netlify or custom domain.
+Sitemap: https://creatorclick.netlify.app/sitemap.xml
